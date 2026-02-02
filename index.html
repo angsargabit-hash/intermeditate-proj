@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | E-commerce product page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section class="all">
+    <header>
+      <div style="display: flex; gap: 2rem;">
+        <div style="display: flex; align-items: center; @media screen and (max-width:768px) {
+        }">
+          <img class="hamburger" width="40px" src="https://www.svgrepo.com/show/506800/burger-menu.svg" alt="">
+          <img src="images/logo.svg" alt="">
+        </div>
+        <div class="navbar">
+          <li>Home</li>
+          <li>About</li>
+          <li>Man</li>
+          <li>Woman</li>
+          <li>Contact</li>
+        </div>
+      </div>
+      <div style="display: flex; align-items: center;gap: 2rem;">
+        <img class="basket-product" src="images/icon-cart.svg" alt="">
+        <p class="product-quantity"></p>
+        <img width="40px" src="images/image-avatar.png" alt="">
+      </div>
+    </header>
+    <div class="cart-items" style="flex-direction: column; width:350px;background-color: rgb(255, 233, 233); padding: 1rem;border-radius: 1rem; position: absolute;right: 10rem; z-index: 99; top: 5rem;box-shadow: 1px 2px 10px;">
+      <p style="font-weight: bold; font-family: sans-serif; border-bottom: 1px solid black;padding-bottom:1rem;">Cart</p>
+      <div class="product-list">
+        <p style="text-align: center;">No product here</p>
+      </div>
+      <button  class="checkout-button" style="background-color: orange;">
+        Checkout
+      </button>
+      </div>
+    </div>
+    <br>
+    <section class="column" style="display: flex; justify-content: center;align-items: center;">
+      <div style="display: flex; flex-direction: column; gap: 1rem; position: relative;">
+        <img class="main-image" src="images/image-product-1.jpg" alt="" style="border-radius: 5%; max-width: 500px; width:100%;">
+        <img class="next" width="30px" src="images/icon-next.svg" alt="">
+        <img width="30px" src="images/icon-previous.svg" class="previous" alt="">
+        <div class="thumbnail" style="display: flex; justify-content: center;align-items: center; gap: 2rem;">
+          <img src="images/image-product-1-thumbnail.jpg" alt="">
+          <img src="images/image-product-2-thumbnail.jpg" alt="">
+          <img src="images/image-product-3-thumbnail.jpg" alt="">
+          <img src="images/image-product-4-thumbnail.jpg" alt="">
+        </div>
+      </div>
+      <div class="right-side">
+        <p style="color: gray; font-family: sans-serif;font-weight: bold;">  Sneaker Company</p>
+        <h1>  Fall Limited Edition Sneakers</h1>
+        <br>
+        <p style="max-width:300px;"> These low-profile sneakers are your perfect casual wear companion. Featuring a 
+    durable rubber outer sole, they’ll withstand everything the weather can offer.</p>
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <p class="price">$125.00</p>
+      <div style=" background-color: black; color: white; padding: 1rem; border-radius: 1rem;">
+        50%
+      </div>
+    </div>
+    <p style="text-decoration: line-through; color: gray;">$250</p>
+    <div style="display: flex;gap: 1rem;" class="buttons">
+      <div style="position: relative;">
+        <div class="quantity" style="width:5rem; text-align: center; justify-content: center;height:1rem;"> </div>
+        <img class="minus" style="position: absolute; top: 25px; left:1rem;" src="images/icon-minus.svg" alt="">
+        <img class="plus" style="position: absolute; top: 20px; right: 1rem;" src="images/icon-plus.svg" alt="">
+      </div>
+      <button class="Add-to"><img src="images/icon-cart.svg" alt="">Add to cart</button>
+    </div>
+      </div>
+    </section>
+  </section>
+  <div class="image-view">
+    <img class="close" style="display: flex; justify-content: end; align-items: end; margin-left:35rem;" src="images/icon-close.svg" alt="">
+    <img style="border-radius: 1rem;" width="600em" src="images/image-product-1.jpg" alt=""> 
+    <div>
+      <img style="position: absolute; background-color: white; padding: 2rem; border-radius: 3rem; bottom:50%;left: 300px;" src="images/icon-next.svg" alt="">
+      <img style="position: absolute; background-color: white; padding: 2rem; border-radius: 3rem; bottom:50%;right: 300px;" src="images/icon-previous.svg" alt="">
+    </div>
+    <div class="thumbnail1" style="display: flex; justify-content: center;align-items: center; gap: 3rem;">
+        <img src="images/image-product-1-thumbnail.jpg" alt="">
+        <img src="images/image-product-2-thumbnail.jpg" alt="">
+        <img src="images/image-product-3-thumbnail.jpg" alt="">
+        <img src="images/image-product-4-thumbnail.jpg" alt="">
+      </div>
+  </div>
+<script src="cart.js"></script>
+</body>
+</html>
